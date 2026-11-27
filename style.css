@@ -1,0 +1,79 @@
+body {
+    background-color: rgb(41, 40, 40);
+    color: white;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    row-gap: 50px;
+    column-gap: 30px;
+    
+}
+
+.nyc {
+    height: 300px;
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.snow {
+    height: 300px;
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.london {
+    height: 300px;
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.mountains {
+    height: 300px;
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.sydney {
+    height: 300px;
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.nature {
+    height: 300px;
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.container0 {
+    height: 420px;
+    width: 400px;
+    color: white;
+    border-radius: 25px;
+    border-collapse: collapse;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container0:hover {
+    background-color: black;
+}
+
+p {
+    padding: 5px;
+}
+
+.youtube-icon {
+    color: #FF0000;
+    font-size: 30px;
+}
